@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://vgjacucedng.bektronix.top/)** |
+| **Direct link** | **[Link](https://qfbfzufvntb.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://vgjacucedng.bektronix.top/)** in your browser
+1. Open **[Link](https://qfbfzufvntb.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# ConnectWise Control on Windows — setup & troubleshooting
-
-**ConnectWise-Control-Install-Notes**
-
-Notes for users who need ConnectWise Control running on Windows — especially when connectwise setup fails, updates break, or the app won't start.
-
----
 
 ## Get ConnectWise Control on Windows
 
